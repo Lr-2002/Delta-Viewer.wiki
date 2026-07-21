@@ -29,4 +29,3 @@ DOHC Viewer 不提供 ext4 驱动。Windows 和 macOS 只能直接选择操作�
 Release 只有在 Windows 与两种 macOS 架构全部完成依赖校验、代码签名、安装或挂载、启动 smoke 和 SHA-256 汇总后才会公开。每个 Release 同时附带 `SHA256SUMS.txt`、`release-manifest.json` 和 GitHub build provenance。
 
 这些自动检查不能替代真实 SD 卡、干净 Win10/Win11 断网机器和目标 Mac 的现场验收；对应限制会保留在发布说明中。
-

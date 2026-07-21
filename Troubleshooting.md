@@ -33,4 +33,3 @@ macOS 可能使 Foxglove 保存的最近文件权限句柄失效。不要修改 
 ## macOS 提示应用已损坏或无法验证
 
 确认下载的是与芯片匹配的正式 DMG，并核对 `SHA256SUMS.txt`。正式包必须通过 Gatekeeper。不要运行移除 quarantine 或关闭 Gatekeeper 的命令；这类提示通常表示下载不完整、架构错误或不是正式签名产物。
-

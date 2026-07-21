@@ -19,4 +19,3 @@ Windows 和 macOS 不能直接读取普通 ext4 SD 卡。exFAT 可以改善跨�
 ## 本地数据位置
 
 Windows 的账号、标注和后台报告位于当前用户的 Tauri app-local-data；macOS 位于 `~/Library/Application Support/com.dohc.viewer/`。卸载应用不会默认删除这些审计数据，删除前应先完成归档。
-
